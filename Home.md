@@ -1,1 +1,1 @@
-Welcome to the Testing2 wiki! 
+Welcome to the Testing2 wiki! [Page2](Page2)
